@@ -37,5 +37,4 @@ class ValidateIncorporatedEntityDetailsService @Inject() (getCtReferenceConnecto
       case Left(error)                    => DetailsDownstreamError(error.getMessage)
     }
   }
-
 }
