@@ -49,7 +49,7 @@ class GetCtReferenceStubController @Inject() (controllerComponents: ControllerCo
     }
   }
 
-  lazy val e2eTestData: Map[String, String] = plasticTaxTestData ++ eclTestData ++ atsTestData ++ mmtarTestData ++ saoTestData
+  lazy val e2eTestData: Map[String, String] = plasticTaxTestData ++ eclTestData ++ atsTestData ++ mmtarTestData ++ saoTestData ++ vatRegistrationTestData
 
   private val mmtarTestData: Map[String, String] = Map(
     "00048839" -> "2177020877", // Limited Company 1
@@ -244,4 +244,22 @@ class GetCtReferenceStubController @Inject() (controllerComponents: ControllerCo
     "56026007" -> "7827727070"
   )
 
+  private lazy val vatRegistrationTestData: Map[String, String] = Map(
+    // Limited Company
+    "37316368" -> "4475219149",
+    "90804430" -> "3428852187",
+    "41220028" -> "9005558249",
+    "40981302" -> "9947033320",
+
+    // NETP Limited Liability Partnership
+    "77794315" -> "9100094315",
+    "88994582" -> "1748622720",
+    "50113394" -> "6642548622",
+
+    // NETP UK Company
+    "73898978" -> "1834243740",
+    "91000060" -> "3202108035",
+    "91000061" -> "5202108034",
+    "91000062" -> "7202108033"
+  )
 }
