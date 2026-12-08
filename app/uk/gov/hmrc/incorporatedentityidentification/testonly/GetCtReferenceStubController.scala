@@ -250,12 +250,6 @@ class GetCtReferenceStubController @Inject() (controllerComponents: ControllerCo
     "90804430" -> "3428852187",
     "41220028" -> "9005558249",
     "40981302" -> "9947033320",
-
-    // NETP Limited Liability Partnership
-    "77794315" -> "9100094315",
-    "88994582" -> "1748622720",
-    "50113394" -> "6642548622",
-
     // NETP UK Company
     "73898978" -> "1834243740",
     "91000060" -> "3202108035",
